@@ -52,7 +52,7 @@ jobs:
               required = ['__init__.py', 'client.py', 'nodes.py', 'pyproject.toml', 'requirements.txt', 'LICENSE', 'README.md', 'docs/README.zh-CN.md', 'docs/screenshot-sources.json']
               assert set(required).issubset(members)
               assert not any(name.startswith(('.git/', '.github/', 'tests/')) or '/__pycache__/' in name or name.startswith('.env') for name in members)
-              for file in [*Path('.').glob('*.py'), *Path('examples').glob('*.json'), *Path('docs/images').glob('*.png')]:
+              for file in [*Path('.').glob('*.py'), *Path('examples').glob('*.json'), *Path('docs/images').glob('*.png'), Path('assets/logo-400.png')]:
                   assert archive.read(file.as_posix()) == file.read_bytes(), file
               packaged = tomllib.loads(archive.read('pyproject.toml').decode())
               assert packaged == metadata

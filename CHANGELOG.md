@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.4 — 2026-12-01
+
+- Bundle the Suno product icon and refresh the version and installation guidance.
+
 ## 0.3.2 — 2026-10-19
 
 - Fix stale pending results by refreshing read-only task lookups on every execution.
