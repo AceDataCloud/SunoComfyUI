@@ -17,13 +17,13 @@ The `AUDIO` output connects to ComfyUI's **Preview Audio** and **Save Audio** no
 
 ## Current version and install source
 
-This source version is **0.3.3**. Check [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases) for its versioned ZIP. The Registry section below retains the last verified **Active 0.3.0 on 2026-10-19**; that older ZIP does not contain this release's updated guide, examples or fixes. To use this version, install its GitHub Release ZIP, or select the exact **0.3.3** Registry release once it becomes Active. Do not substitute the initial nightly selection for a verified stable release.
+This source version is **0.3.4**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.3.3**. Check the [live Registry listing](https://registry.comfy.org/nodes/ace-suno) for current releases.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/ace-suno/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
 ## 1. Install
 
-Open the official [Suno Registry page](https://registry.comfy.org/nodes/ace-suno), or open **Manager → Custom Nodes Manager** and search **Suno**. Use **Ace Data Cloud** as a fallback to find this publisher’s packages. Select **Suno**, confirm publisher **acedatacloud** and source repository [`AceDataCloud/SunoComfyUI`](https://github.com/AceDataCloud/SunoComfyUI), then click **Install**. In **Select Version**, explicitly select the approved Registry stable release **0.3.0**. The normal dialog may initially highlight **nightly**; do not accept it for this stable-release tutorial. Keep dependency installation enabled. After **Restart Required**, restart ComfyUI and refresh the browser. Registry ID: `ace-suno`.
+Open the official [Suno Registry page](https://registry.comfy.org/nodes/ace-suno), or open **Manager → Custom Nodes Manager** and search **Suno**. Use **Ace Data Cloud** as a fallback to find this publisher’s packages. Select **Suno**, confirm publisher **acedatacloud** and source repository [`AceDataCloud/SunoComfyUI`](https://github.com/AceDataCloud/SunoComfyUI), then click **Install**. In **Select Version**, explicitly select the verified Registry stable release **0.3.3**. The normal dialog may initially highlight **nightly**; do not accept it for this stable-release tutorial. Keep dependency installation enabled. After **Restart Required**, restart ComfyUI and refresh the browser. Registry ID: `ace-suno`.
 
 ![Actual ComfyUI-Manager list with this Ace service package](docs/images/manager-discovery.png)
 
@@ -135,6 +135,6 @@ python -m unittest discover -s tests -v
 python -m py_compile __init__.py client.py nodes.py
 ```
 
-`pyproject.toml` declares source version `0.3.2`, existing ID `ace-suno`, and publisher `acedatacloud`. The separately published Active Registry version is still `0.3.0` as last checked on 2026-10-20; do not upload over that version or interpret the source declaration as Registry activation. Its 400×400 icon is a proportional resize of the [canonical Ace logo](https://cdn.acedata.cloud/assets/logo.png) to meet the Registry size limit.
+`pyproject.toml` declares Registry ID `ace-suno` and publisher `acedatacloud`. The package includes the [400×400 Suno icon](assets/logo-400.png), which matches the Registry card artwork.
 
 Task lookup nodes refresh the same task on every queued execution rather than reusing a cached pending result. Paid submissions retain stable caching when inputs are unchanged, so refreshing a query does not resubmit generation. Disable auto-queue/auto-run before importing or running these workflows, and explicitly submit once.
