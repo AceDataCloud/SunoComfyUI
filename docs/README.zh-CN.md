@@ -9,7 +9,7 @@
 
 ## 当前版本与安装来源
 
-本源码版本为 **0.3.4**，独立 ZIP 见 [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases)。2026-12-01 已用 ComfyUI 0.46.0 和 Manager 4.5 安装 Registry 默认版本 **0.3.3**。当前版本以 [Registry 页面](https://registry.comfy.org/nodes/ace-suno) 为准。源包内的 [Suno 图标](../assets/logo-400.png) 与 Registry 卡片图一致。
+本源码版本为 **0.3.5**，独立 ZIP 见 [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases)。2026-12-01 已用 ComfyUI 0.46.0 和 Manager 4.5 安装 Registry 默认版本 **0.3.3**。当前版本以 [Registry 页面](https://registry.comfy.org/nodes/ace-suno) 为准。源包内的 [Suno 图标](../assets/logo-400.png) 与 Registry 卡片图一致。
 
 从 GitHub ZIP 安装：停止 ComfyUI，先备份已有同名节点目录，把 ZIP 内文件解压到 `ComfyUI/custom_nodes/ace-suno/`（不要多嵌套一层目录），在该目录运行 `python -m pip install -r requirements.txt`，然后重启并刷新。API Token 仍只配在实际启动进程环境中。GitHub ZIP 安装与 Registry/Manager 正式稳定版安装是不同路径。
 

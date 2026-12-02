@@ -17,7 +17,7 @@ The `AUDIO` output connects to ComfyUI's **Preview Audio** and **Save Audio** no
 
 ## Current version and install source
 
-This source version is **0.3.4**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.3.3**. Check the [live Registry listing](https://registry.comfy.org/nodes/ace-suno) for current releases.
+This source version is **0.3.5**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.3.3**. Check the [live Registry listing](https://registry.comfy.org/nodes/ace-suno) for current releases.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/ace-suno/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
