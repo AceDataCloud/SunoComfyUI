@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.5 — 2026-12-03
+
+- Package the product icon and current first-key setup guide.
+- Author release and Registry approval remain separate.
+
 ## 0.3.4 — 2026-12-01
 
 - Bundle the Suno product icon and refresh the version and installation guidance.
