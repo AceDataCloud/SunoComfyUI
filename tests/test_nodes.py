@@ -20,9 +20,11 @@ class SunoNodeTests(unittest.TestCase):
     def test_all_dify_model_ids_have_correct_operation(self):
         audio = nodes.AceSunoGenerate.INPUT_TYPES()["required"]["model"][0]
         lyrics = nodes.AceSunoGenerateLyrics.INPUT_TYPES()["required"]["model"][0]
-        self.assertEqual(len(audio), 10)
+        self.assertEqual(len(audio), 12)
+        self.assertIn("chirp-v6.1", audio)
+        self.assertIn("chirp-v6.1-wild", audio)
         self.assertEqual(set(lyrics), {"default", "remi-v1"})
-        self.assertEqual(len(set(audio) | set(lyrics)), 12)
+        self.assertEqual(len(set(audio) | set(lyrics)), 14)
 
     def test_lyrics_task_id_is_visible_without_claiming_completion(self):
         with patch.object(nodes, "generate_lyrics", return_value=("pending", "lyrics-123", "", "trace-123")):

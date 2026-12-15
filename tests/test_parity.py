@@ -17,7 +17,7 @@ nodes = sys.modules['parity_comfy.parity_nodes']
 client_module = sys.modules['parity_comfy.dify_client']
 Client = client_module.AceDataSunoClient
 EXPECTED_TOOLS = ['suno_create_persona', 'suno_create_voice', 'suno_create_vox_audio', 'suno_custom_models', 'suno_delete_persona', 'suno_enhance_style', 'suno_generate_audios', 'suno_generate_lyrics', 'suno_get_midi', 'suno_get_mp3', 'suno_get_mp4', 'suno_get_timing', 'suno_get_wav', 'suno_list_personas', 'suno_mashup_lyrics', 'suno_projects', 'suno_task_retrieve', 'suno_tasks_retrieve_batch', 'suno_upload_reference_audio']
-EXPECTED_MODELS = ['chirp-v3-0', 'chirp-v3-5', 'chirp-v4', 'chirp-v4-5', 'chirp-v4-5-plus', 'chirp-v5', 'chirp-v5-5', 'chirp-v6', 'chirp-v6-mini', 'chirp-v6-wild', 'default', 'remi-v1']
+EXPECTED_MODELS = ['chirp-v3-0', 'chirp-v3-5', 'chirp-v4', 'chirp-v4-5', 'chirp-v4-5-plus', 'chirp-v5', 'chirp-v5-5', 'chirp-v6', 'chirp-v6-mini', 'chirp-v6.1', 'chirp-v6.1-wild', 'chirp-v6-wild', 'default', 'remi-v1']
 
 
 class ParityTests(unittest.TestCase):

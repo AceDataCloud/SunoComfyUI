@@ -7,6 +7,8 @@
 五个引导节点包括 **Suno Submit Music**（收费生成一次并显示任务 ID）、**Suno Retrieve Task**（只查询已有任务）、**Suno Load Audio**（解码成 ComfyUI `AUDIO`），以及歌词提交和歌词任务查询。音乐节点覆盖当前 Dify Suno 插件的 10 个音乐 model ID，歌词节点覆盖 `default`、`remi-v1`。另有 19 个合同驱动节点逐项覆盖 Dify 正式工具定义与 action。引导工作流使用返回的第一首音频；高级节点的 `media_urls_json` 保留全部链接。
 
 
+在歌曲生成的 `model` 参数中选择 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 当前版本与安装来源
 
 本源码版本为 **0.3.5**，独立 ZIP 见 [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases)。2026-12-01 已用 ComfyUI 0.46.0 和 Manager 4.5 安装 Registry 默认版本 **0.3.3**。当前版本以 [Registry 页面](https://registry.comfy.org/nodes/ace-suno) 为准。源包内的 [Suno 图标](../assets/logo-400.png) 与 Registry 卡片图一致。
@@ -79,7 +81,7 @@ Key 只放在私有 shell 或进程管理器中，不写入工作流 JSON、仓�
 
 只点击一次 **Run**，从 **Preview as Text** 复制 **Suno task ID**。异步请求被接受不代表歌曲已完成。若提交超时或没有任务 ID，先查 Ace 请求记录；插件不会自动重试收费生成。
 
-音乐模型：`chirp-v6`、`chirp-v6-wild`、`chirp-v6-mini`、`chirp-v5-5`、`chirp-v5`、`chirp-v4-5-plus`、`chirp-v4-5`、`chirp-v4`、`chirp-v3-5`、`chirp-v3-0`。旧模型使用前请核对当前可用性和价格。
+音乐模型：`chirp-v6`、`chirp-v6-wild`、`chirp-v6-mini`、`chirp-v6.1`、`chirp-v6.1-wild`、`chirp-v5-5`、`chirp-v5`、`chirp-v4-5-plus`、`chirp-v4-5`、`chirp-v4`、`chirp-v3-5`、`chirp-v3-0`。旧模型使用前请核对当前可用性和价格。
 
 ![ComfyUI 0.39.0 中导入的提交工作流](images/01-submit-local.png)
 

@@ -16,7 +16,7 @@ COMPLETE = {"complete", "completed", "succeed", "succeeded", "success", "finishe
 FAILED = {"failed", "error", "cancelled", "canceled", "rejected"}
 MAX_AUDIO_BYTES = 64 * 1024 * 1024
 AUDIO_MODELS = (
-    "chirp-v6", "chirp-v6-wild", "chirp-v6-mini", "chirp-v5-5", "chirp-v5",
+    "chirp-v6", "chirp-v6-wild", "chirp-v6-mini", "chirp-v6.1", "chirp-v6.1-wild", "chirp-v5-5", "chirp-v5",
     "chirp-v4-5-plus", "chirp-v4-5", "chirp-v4", "chirp-v3-5", "chirp-v3-0",
 )
 LYRICS_MODELS = ("default", "remi-v1")
