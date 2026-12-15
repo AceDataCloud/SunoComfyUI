@@ -15,9 +15,11 @@ Generate Suno music with your Ace Data Cloud account, retrieve the **same task I
 The `AUDIO` output connects to ComfyUI's **Preview Audio** and **Save Audio** nodes. The starter workflow uses the first track if a task returns multiple tracks. The music node offers all ten music model IDs in the current [Suno Dify plugin](https://github.com/AceDataCloud/SunoDify); the lyrics node offers its other two model IDs. Nineteen additional schema-backed nodes expose all Dify tool definitions and their actions. Their `media_urls_json` output preserves every returned media link. Model availability and price can vary.
 
 
+Set the song generation `model` to `chirp-v6.1` for standard V6.1 or `chirp-v6.1-wild` for variations in style and instrumentation.
+
 ## Current version and install source
 
-This source version is **0.3.5**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.3.3**. Check the [live Registry listing](https://registry.comfy.org/nodes/ace-suno) for current releases.
+This source version is **0.3.7**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/SunoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.3.3**. Check the [live Registry listing](https://registry.comfy.org/nodes/ace-suno) for current releases.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/ace-suno/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
@@ -83,7 +85,7 @@ Download [01-submit-suno.json](examples/01-submit-suno.json) and drag it onto th
 - Model: `chirp-v6` (change it only after checking price and availability).
 - Instrumental: enabled.
 
-Music models: `chirp-v6`, `chirp-v6-wild`, `chirp-v6-mini`, `chirp-v5-5`, `chirp-v5`, `chirp-v4-5-plus`, `chirp-v4-5`, `chirp-v4`, `chirp-v3-5`, and `chirp-v3-0`. Check current availability and pricing before choosing a legacy model.
+Music models: `chirp-v6`, `chirp-v6-wild`, `chirp-v6-mini`, `chirp-v6.1`, `chirp-v6.1-wild`, `chirp-v5-5`, `chirp-v5`, `chirp-v4-5-plus`, `chirp-v4-5`, `chirp-v4`, `chirp-v3-5`, and `chirp-v3-0`. Check current availability and pricing before choosing a legacy model.
 
 ![Imported submit workflow in ComfyUI 0.39.0](docs/images/01-submit-local.png)
 
